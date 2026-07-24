@@ -1,0 +1,10 @@
+[project]
+name = "framevault"
+version = "0.1.0"
+description = "Inventory and label management for picture frame shops"
+requires-python = ">=3.11"
+dependencies = []
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["."]
