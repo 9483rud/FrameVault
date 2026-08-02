@@ -1,9 +1,13 @@
 from __future__ import annotations
 import json
+import sys
 from dataclasses import dataclass
 from pathlib import Path
 from urllib.parse import parse_qs, unquote, urlparse
 from wsgiref.simple_server import make_server
+
+if __package__ in (None, ''):
+    sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
 from backend.config import BASE_DIR
 from backend.services.database_service import DatabaseService
 from backend.services.item_service import ItemService
